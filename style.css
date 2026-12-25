@@ -1,0 +1,114 @@
+/* ========== 1. VARIABLES ========== */
+:root {
+  --cream: #f5f2ea;
+  --grid-line: #e5e0d5;
+  --black: #1a1a1a;
+  --white: #ffffff;
+  --yellow: #f2d06b;
+  --orange: #e0644a;
+  --green: #3f8f7a;
+  --mint: #e3ece8;
+
+  --font-main: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --border: 3px solid var(--black);
+  --shadow: 5px 5px 0 var(--black);
+}
+
+/* ========== 2. BASE ========== */
+body {
+  font-family: var(--font-main);
+  color: var(--black);
+  background-color: var(--cream);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.window-body {
+  text-align: center;
+  padding: 24px 32px 32px;
+}
+
+.window-body img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  border: var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.hero h4 {
+  color: var(--orange);
+}
+
+.window {
+  background-color: var(--white);
+  box-shadow: var(--shadow);
+  border-radius: 25px;
+  overflow: hidden;
+  max-width: 600px;
+  margin: 40px auto;
+}
+.window-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: var(--border);
+}
+
+
+.window-url {
+  margin-left:auto;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--black);
+}
+
+.dot.red {background-color: var(--orange);}
+.dot.yellow {background-color: var(--yellow);}
+.dot.green {background-color: var(--green);}
+
+/* ========== BUTTONS ========== */
+.hero-buttons {
+  display: flex;              /* buttons side by side */
+  flex-wrap: wrap;            /* go to the next line if they don't fit */
+  justify-content: center;    /* center the row */
+  gap: 12px;                  /* space between each button */
+  margin-top: 16px;           /* space above each row */
+}
+
+.brutal-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-family: var(--font-main);
+  font-weight: 700;
+  color: var(--black);
+  text-decoration: none;
+  background-color: var(--white);
+  border: var(--border);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--black);
+  transition: transform 0.1s, box-shadow 0.1s, background-color 0.2s;
+}
+
+.brutal-btn:hover {
+  background-color: var(--yellow);
+}
+
+.brutal-btn:active {
+  transform:translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--black);
+}
