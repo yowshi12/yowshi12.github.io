@@ -6,6 +6,7 @@
   --white: #ffffff;
   --yellow: #f2d06b;
   --orange: #e0644a;
+  --orange-dark: #b8432b;
   --green: #3f8f7a;
   --mint: #e3ece8;
 
@@ -158,8 +159,25 @@ header {
   border: var(--border);
   border-radius: 8px;
   box-shadow: 3px 3px 0 var(--black);
+  transition: transform 0.2s, background-color 0.2s;
 }
 
+.logo:hover .logo-mark {
+  transform: rotate(-10deg);
+  background-color: var(--orange-dark);
+}
+
+.star {
+  display: none;
+}
+
+.logo:hover .mark-text {
+  display: none;
+}
+
+.logo:hover .star {
+  display: inline;
+}
 nav {
   display: flex;
   gap: 24px;
