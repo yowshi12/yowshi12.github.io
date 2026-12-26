@@ -90,6 +90,17 @@ body {
   cursor: pointer;
 }
 
+/* the animation: a "movie" of the scissors moving */
+@keyframes snip {
+  from { left: 24px; }                  /* start: top-left, where it is now */
+  to   { left: calc(100% - 72px); }     /* end: near the top-right corner */
+}
+
+/* play the animation only after the card was clicked */
+.project-card.is-cut .scissors {
+  animation: snip 0.8s ease-in-out forwards;
+}
+
 .scissors-icon {
   display: inline-block;
   transform: rotate(-90deg);
