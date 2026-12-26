@@ -17,6 +17,15 @@
 }
 
 /* ========== 2. BASE ========== */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+
 body {
   font-family: var(--font-main);
   color: var(--black);
@@ -104,6 +113,7 @@ body {
   transition: transform 0.1s, box-shadow 0.1s, background-color 0.2s;
 }
 
+
 .brutal-btn:hover {
   background-color: var(--yellow);
 }
@@ -111,4 +121,56 @@ body {
 .brutal-btn:active {
   transform:translate(3px, 3px);
   box-shadow: 1px 1px 0 var(--black);
+}
+
+/* ========== HEADER ========== */
+header {
+  display: flex;
+  justify-content: space-between;  /* logo left, links right */
+  align-items: center;             /* center them vertically */
+  padding: 16px 24px;
+  background-color: var(--cream);
+  border-bottom: var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--black);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 16px;
+  background-color: var(--yellow);
+  border: var(--border);
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 var(--black);
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: var(--black);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: var(--orange);
 }
