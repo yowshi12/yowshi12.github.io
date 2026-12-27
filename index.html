@@ -28,70 +28,117 @@
   </header>
 
   <main>
-  <section class="hero" id="home">
-    <div class="window">
-      <div class="window-bar">
-        <span class="dot red"></span>
-        <span class="dot yellow"></span>
-        <span class="dot green"></span>
-        <span class="window-url">portfolio.yoshikazu.dev</span>
-      </div>
-      <div class="window-body">
-        <img src="images/yoshi.jpg" alt="Yoshikazu Takeo">
-        <span class="badge rounded-pill bg-success-subtle text-success-emphasis border border-success-subtle">
-           Open to Full-Stack / Web Developer Roles
-        </span>
-        <h1>YOSHIKAZU TAKEO</h1>
-        <h4>Full Stack Engineer</h4>
-        <p>Full-stack developer in Japan building web apps with <strong>Ruby on Rails</strong>, <strong>JavaScript</strong>, and <strong>AI APIs</strong>.</p>
-        <div class="hero-buttons">
-          <a href="https://github.com/yowshi12" class="brutal-btn">GitHub</a>
-          <a href="https://www.linkedin.com/in/yoshikazu-takeo/" class="brutal-btn">LinkedIn</a>
-          <a href="mailto:takeoyoshikazu@gmail.com" class="brutal-btn">Email</a>
-        </div>
-        <div class="hero-buttons">
-          <a href="resume.pdf" class="brutal-btn" target="_blank">Resume / CV</a>
-          <a href="resume-plain.pdf" class="brutal-btn" target="_blank">Resume (Plain)</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-
-    <div class="project-card">
-      <button class="scissors" aria-label="Cut out project-card"><span class="scissors-icon">✂️</span></button>
+    <section class="hero" id="home">
       <div class="window">
         <div class="window-bar">
           <span class="dot red"></span>
           <span class="dot yellow"></span>
           <span class="dot green"></span>
-          <span class="window-url">HanashiAI.app</span>
-          <span class="live">LIVE</span>
+          <span class="window-url">portfolio.yoshikazu.dev</span>
         </div>
-
         <div class="window-body">
-          <img src="hanashiAI.png" alt="hanashiAI screenshot">
-          <p class="project-label">01 / Featured App</p>
-          <h3>HanashiAI</h3>
-          <p> A mobile web app that helps travelers in Japan practice speaking Japanese
-            for real situations, like ordering at a café. Users pick a nearby place on
-            the map, roleplay with AI, and get feedback on their speaking.
-            I built the <strong>AI practice chat</strong> with voice input and audio
-            playback, phrase saving, and <strong>PWA</strong> install support.
-          </p>
+          <img src="images/yoshi.jpg" alt="Yoshikazu Takeo">
+          <span class="badge rounded-pill bg-success-subtle text-success-emphasis border border-success-subtle">
+            Open to Full-Stack / Web Developer Roles
+          </span>
+          <h1>YOSHIKAZU TAKEO</h1>
+          <h4>Full Stack Engineer</h4>
+          <p>Full-stack developer in Japan building web apps with <strong>Ruby on Rails</strong>, <strong>JavaScript</strong>, and <strong>AI APIs</strong>.</p>
+          <div class="hero-buttons">
+            <a href="https://github.com/yowshi12" class="brutal-btn">GitHub</a>
+            <a href="https://www.linkedin.com/in/yoshikazu-takeo/" class="brutal-btn">LinkedIn</a>
+            <a href="mailto:takeoyoshikazu@gmail.com" class="brutal-btn">Email</a>
+          </div>
+          <div class="hero-buttons">
+            <a href="resume.pdf" class="brutal-btn" target="_blank">Resume / CV</a>
+            <a href="resume-plain.pdf" class="brutal-btn" target="_blank">Resume (Plain)</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project-card">
+        <button class="scissors" aria-label="Cut out project-card"><span class="scissors-icon">✂️</span></button>
+
+        <div class="tech-reveal">
+          <h4>Under the Hood</h4>
+
+          <div class="tech-group">
+            <h5>Backend</h5>
+            <ul class="tags">
+              <li>Ruby on Rails</li>
+              <li>PostgreSQL</li>
+              <li>Solid Queue (background jobs)</li>
+              <li>Devise (user login)</li>
+              <li>Geocoder</li>
+            </ul>
+          </div>
+
+          <div class="tech-group">
+            <h5>AI</h5>
+            <ul class="tags">
+              <li>RubyLLM</li>
+              <li>OpenAI API (roleplay + feedback)</li>
+              <li>OpenAI Speech-to-Text</li>
+              <li>Gemini Text-to-Speech</li>
+            </ul>
+          </div>
+
+          <div class="tech-group">
+            <h5>Frontend</h5>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>Stimulus</li>
+              <li>Turbo</li>
+              <li>Bootstrap / SCSS</li>
+              <li>PWA (installable)</li>
+            </ul>
+          </div>
+
+          <div class="tech-group">
+            <h5>APIs &amp; Deploy</h5>
+            <ul class="tags">
+              <li>Google Maps API</li>
+              <li>MediaRecorder API</li>
+              <li>Heroku</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="window">
+          <div class="window-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="window-url">HanashiAI.app</span>
+            <span class="live">LIVE</span>
+          </div>
+
+          <div class="window-body">
+            <img src="hanashiAI.png" alt="hanashiAI screenshot">
+            <p class="project-label">01 / Featured App</p>
+            <h3>HanashiAI</h3>
+            <p> A mobile web app that helps travelers in Japan practice speaking Japanese
+              for real situations, like ordering at a café. Users pick a nearby place on
+              the map, roleplay with AI, and get feedback on their speaking.
+              I built the <strong>AI practice chat</strong> with voice input and audio
+              playback, phrase saving, and <strong>PWA</strong> install support.
+            </p>
+
+            <p class="cut-hint">✂️ Cut the card to see the tech behind it</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="tech-stack"></section>
     <section id="contact"></section>
   </main>
 
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="javascript/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="javascript/script.js"></script>
 </body>
 </html>

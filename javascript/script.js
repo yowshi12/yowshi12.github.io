@@ -1,5 +1,5 @@
 document.querySelectorAll(".scissors").forEach((button) => {
   button.addEventListener("click", () => {
-    button.closest(".project-card").classList.add("is-cut");
+    button.closest(".project-card").classList.toggle("is-cut");
   });
 });
