@@ -1,14 +1,14 @@
 /* =====================================================
-   TABLE OF CONTENTS
-   1. Variables    – colors, fonts, border & shadow
-   2. Base         – html, body, sections
-   3. Shared       – window card, window bar, dots, buttons
-   4. Header       – nav bar, YT logo, nav links
-   5. Hero         – profile photo, title, hero buttons
-   6. Projects     – project card, scissors cut animation
-   7. Tech Stack   – (coming soon)
-   8. Contact      – (coming soon)
-   ===================================================== */
+TABLE OF CONTENTS
+1. Variables    – colors, fonts, border & shadow
+2. Base         – html, body, sections
+3. Shared       – window card, window bar, dots, buttons
+4. Header       – nav bar, YT logo, nav links
+5. Hero         – profile photo, title, hero buttons
+6. Projects     – project card, scissors cut animation
+7. Tech Stack   – (coming soon)
+8. Contact      – (coming soon)
+===================================================== */
 
 
 /* ========== 1. VARIABLES ========== */
@@ -44,8 +44,8 @@ body {
   color: var(--black);
   background-color: var(--cream);
   background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  linear-gradient(var(--grid-line) 1px, transparent 1px),
+  linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
@@ -302,12 +302,17 @@ nav a:hover {
 
 /* after clicking the scissors */
 .project-card.is-cut .window {
-  transform: translateX(35%) rotate(4deg);   /*slide 85% to the right + strong tilt */
+  transform: translateX(40%) rotate(4deg);   /*slide 85% to the right + strong tilt */
   box-shadow: 12px 12px 0 var(--black);             /* bigger shadow */
 }
 
 #projects {
   overflow-x: clip;
+}
+/*cut instruction*/
+.cut-hint {
+  font-family: var(--font-mono);
+  color: var(--orange);
 }
 
 /* --- Project window bar (black) --- */
@@ -340,9 +345,15 @@ nav a:hover {
   background-color: var(--yellow);
   border: var(--border);
   border-radius: 25px;
-  padding-right: 52%;
   padding: 24px;
+  padding-right: 62%;
   overflow: auto;          /* if the content is too tall, it scrolls instead of spilling out */
+
+  display: grid;                 /* ← the grid lives here now */
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-content: start;
+
 }
 
 /* tags inside the tech panel: one per line */
@@ -352,6 +363,7 @@ nav a:hover {
 }
 
 .tech-reveal h4 {
+  grid-column: 1 / -1;
   font-family: var(--font-mono);
   text-transform: uppercase;    /* UNDER THE HOOD */
   margin-bottom: 16px;
@@ -383,6 +395,16 @@ nav a:hover {
   box-shadow: 2px 2px 0 var(--black);
   padding: 4px 10px;
   background-color: var(--white);
+}
+
+/* project buttons */
+.project-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
 }
 
 /* ========== 7. TECH STACK ========== */
