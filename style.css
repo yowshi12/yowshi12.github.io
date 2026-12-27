@@ -408,7 +408,67 @@ nav a:hover {
 }
 
 /* ========== 7. TECH STACK ========== */
-/* coming soon */
+#tech-stack .window {
+  max-width: 900px;
+}
+
+#tech-stack .window-body {
+  text-align: left;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 4px;
+}
+
+.section-subtitle {
+  font-family: var(--font-mono);
+  color: gray;
+  margin-bottom: 24px;
+}
+
+/* --- Categories --- */
+.tech-category {
+  margin-bottom: 24px;           /* space between groups */
+}
+
+.tech-category h3 {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+/* --- The grid of boxes --- */
+.tech-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* --- One tech box --- */
+.tech-grid li {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  text-align: center;
+  padding: 12px 20px;
+  background-color: var(--cream);
+  border: var(--border);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--black);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* small "lift" when the mouse is over a box */
+.tech-grid li:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--black);
+}
 
 
 /* ========== 8. CONTACT ========== */
