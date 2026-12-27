@@ -65,12 +65,17 @@ body {
   max-width: 940px ;
   margin: auto;
   position: relative;
+  transition: border-color 0.3s 0.8s;
+}
+
+.project-card.is-cut {
+  border-color: transparent;
 }
 
 .scissors {
   /* position: on the dashed line */
   position: absolute;
-  top: -24px;
+  top: -18px;
   left: 24px;
   z-index: 1;
 
@@ -106,9 +111,17 @@ body {
   transform: rotate(-90deg);
 }
 
+/* normal: before clicking */
 .project-card .window {
   max-width: 900px;
   margin: 0 auto ;
+  transition: transform 0.3s 0.8s, box-shadow 0.3s 0.8s;
+}
+
+/* after clicking the scissors */
+.project-card.is-cut .window {
+  transform: translate(-6px, -6px) rotate(-1deg);   /* lift up-left and tilt a little */
+  box-shadow: 12px 12px 0 var(--black);             /* bigger shadow */
 }
 
 .project-card .window-bar {
@@ -138,6 +151,7 @@ body {
   overflow: hidden;
   max-width: 600px;
   margin: 40px auto;
+  border: var(--border);
 }
 .window-bar {
   display: flex;
